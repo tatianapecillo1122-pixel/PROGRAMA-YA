@@ -1,0 +1,189 @@
+* {
+	margin:0;
+	padding:0;
+	box-sizing:border-box;
+}
+body {
+	font-family: 'Roboto', sans-serif;
+
+}
+header {
+	background: rgb(245,245,245);
+}
+.contenedor {
+	width:90%;
+	margin:auto;
+}
+header .contenedor {
+	display:flex;
+	justify-content:space-between;
+	align-items:center;
+	flex-direction:row;
+}
+.logo {
+	color:blueviolet;
+	font-size:2.5em;
+	font-weight:bold;
+}
+.logo, nav {
+	padding:10px;
+}
+nav a {
+	text-decoration: none;
+	color: black;
+	font-weight: bold;
+	padding: 5px 10px;
+}
+nav a:hover {
+	color:white;
+	background:blueviolet;
+}
+#aprende{
+	background:url("imagenes/hero.jpg");
+	background-size:cover;
+	background-position:center center;
+	height:70vh;
+	display:flex;
+	flex-direction:column;
+	justify-content:center;
+	align-items:center;
+	text-align:center;
+}
+#aprende h1{
+	color:white;
+	font-size:2;
+	margin-bottom:3%;
+}
+button{
+	background:rgb(138,63,226);
+	color:white;
+	border-radius:5px;
+	padding:10px;
+	font-size:1.2em;
+	font-weight:bold;
+}
+button:hover{
+	background:rgb(113,21,200);
+}
+span {
+	color:blueviolet;
+	font-size:1.3em;
+}	
+#programa_ya {
+	text-align:center;
+}
+#nuestros_programas .titulos_violeta{
+	text-align:center;
+	color:blueviolet;
+	padding:5%;
+}
+#programa_ya p{
+	padding:30px;
+}
+#nuestros_programas {
+	background:linear-gradient(black,blueviolet);
+}
+#nuestros_programas .programas {
+	display:flex;
+	flex-direction:row;
+	text-align:center;
+	color:white;
+	padding-bottom:5%;
+}
+#nuestros_programas button {
+	margin:15%;
+}
+#nuestros_programas h1{
+	margin-bottom: 20px 0 ;
+}
+#nuestros_programas span {
+	color:white;
+	text-shadow:
+	0 0 10px cyan,
+	0 0 20px cyan,
+	0 0 40px cyan;
+}
+#nuestros_programas p {
+	margin: 0 8px;
+}
+#cartauno {
+	background-image: linear-gradient(rgb(0,0,0,0.5),rgb(0,0,0)), url("imagenes/cartauno.jpg"); 
+	background-size:cover;
+	background-position:right;
+	margin:0 2%;
+	border-radius:10px;
+}
+#cartaDos {
+	background-image: linear-gradient(rgb(0,0,0,0.5),rgb(0,0,0)),url("imagenes/cartados.jpg"); 
+	background-size:cover;
+	background-position:center center;
+	margin:0 2%;
+	border-radius:10px;
+}
+#cartaTres {
+	background-image: linear-gradient(rgb(0,0,0,0.5),rgb(0,0,0)),url("imagenes/cartatres.jpg"); 
+	margin:0 2%;
+	border-radius:10px;
+	
+}
+
+#caracteristicas .contenedor{
+	
+	height:50vh;
+	display:flex;
+	justify-content:center;
+	align-items:center;
+}
+#caracteristicas ul {
+	text-align:center;
+	font-weight:bold;
+	list-style:none; 
+}
+#caracteristicas li {
+	margin:15px;
+}
+#listo{
+	background:linear-gradient(black, blueviolet);
+	height:60vh;
+	display:flex;
+	flex-direction:column;
+	justify-content:center;
+	align-items:center;
+	text-align:center;
+}
+#listo h1{
+	color:white;
+	font-size:2.5em;
+	margin-bottom:3%;
+}
+footer .contenedor{
+	height :100px; 
+	display:flex;
+	justify-content:center;
+	align-items:end;
+}
+#footer p{
+	color:gray;
+}
+	
+
+@media (max-width: 720px) {
+	header .contenedor {
+		flex-direction:column;
+}
+
+header nav {
+		display:flex;
+		flex-direction:column;
+		justify-content:center;
+}
+	#nuestros_programas .programas {
+	flex-direction:column;
+	}
+	#cartauno,#cartaDos,#cartaTres {
+		margin:30px;
+	}
+}
+
+	
+	
